@@ -9,31 +9,7 @@
 </head>
 <body>
 
-  <script>
-    var password = "vancouver";
-    (function passcodeprotect() {
-        var passcode = prompt("Enter the password");
 
-        // Check if the user cancels the prompt
-        if (passcode === null) {
-            alert("Redirecting to the homepage.");
-            window.location.href = "https://www.monicamoore.ca";  // Redirects on cancel
-            return; // Exit the script
-        }
-
-        // Incorrect password loop
-        while (passcode !== password) {
-            passcode = prompt("Incorrect password. Enter the password again or click Cancel to go back.");
-
-            // Check if the user cancels the prompt again
-            if (passcode === null) {
-                alert("Redirecting to the homepage.");
-                window.location.href = "https://www.monicamoore.ca";  // Redirects on cancel
-                return; // Exit the script
-            }
-        }
-    }());
-</script>
 <!--
   EDITING:
   - Shared visual system: site.css

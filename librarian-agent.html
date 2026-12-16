@@ -9,31 +9,8 @@
 <link href="site.css" rel="stylesheet"/>
 </head>
 <body>
-<script>
-    var password = "vancouver";
-    (function passcodeprotect() {
-        var passcode = prompt("Enter the password");
 
-        // Check if the user cancels the prompt
-        if (passcode === null) {
-            alert("Redirecting to the homepage.");
-            window.location.href = "https://www.monicamoore.ca";  // Redirects on cancel
-            return; // Exit the script
-        }
 
-        // Incorrect password loop
-        while (passcode !== password) {
-            passcode = prompt("Incorrect password. Enter the password again or click Cancel to go back.");
-
-            // Check if the user cancels the prompt again
-            if (passcode === null) {
-                alert("Redirecting to the homepage.");
-                window.location.href = "https://www.monicamoore.ca";  // Redirects on cancel
-                return; // Exit the script
-            }
-        }
-    }());
-</script>
 <nav aria-label="Portfolio navigation" class="shell utility">
 <a href="index.html">← All work</a>
 <div class="utility__right">
@@ -232,9 +209,16 @@
 </section>
 <section class="case-section case-section--outcome">
 
-<h2>A phased path from concept to product</h2>
-<p>We scoped implementation in stages: first build unified Reviews using existing infrastructure, then add cleanup workflows (duplicates, stale content, conflicts), and finally bring Librarian recommendations into existing reviews as agent capabilities matured.</p>
-<div class="status-card"><strong>Stage reached</strong><p>The unified Reviews design reached engineering handoff. The broader agent experience had been tested with customers and was being scoped when I left Loopio; it wasn't a fully launched product.</p></div>
+<h2>A phased rollout</h2>
+
+<p><strong>Phase 1: Cleanup agent (shipped)</strong><br>
+The Librarian proactively identifies duplicate, outdated, and conflicting content, helping teams keep their libraries accurate and up to date.</p>
+
+<p><strong>Phase 2: Unified Reviews</strong><br>
+Bring all content review workflows into a single queue, giving teams one place to manage library maintenance.</p>
+
+<p><strong>Phase 3: AI-assisted reviews</strong><br>
+Integrate Librarian recommendations directly into existing review workflows, helping reviewers make faster, more informed decisions.</p>
 </section>
 <section class="case-section">
 
